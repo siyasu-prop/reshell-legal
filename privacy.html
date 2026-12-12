@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reshell Privacy Policy</title>
+<link rel="icon" href="hermi.svg" type="image/svg+xml">
+<link rel="stylesheet" href="legal.css">
+</head><body>
+<nav><a class="brand" href="index.html">Reshell</a><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a><a href="safety.html">Safety</a><a href="licenses.html">Licences</a></nav>
+
+<h1>Reshell: Privacy Policy</h1>
+<p class="muted">App: <b>Reshell</b> (Android, package app.reshell) · Effective: 8 December 2026 · Last updated: 11 December 2026</p>
+
+<p>Reshell gives an old Android phone a new job. The same app has two roles, chosen when you first open it:</p>
+<ul>
+<li><b>Spare phone</b> (“your spare phone”): keeps backups. It runs a small web server on your home Wi-Fi and stores the photos and files your other devices send it.</li>
+<li><b>Everyday phone</b>: your normal Android phone. It backs up its photos, videos and the folders you choose to one or more of your spare phones by itself, and can send other files you pick.</li>
+</ul>
+<p>iPhones and computers use a web browser instead of the app. This policy explains what information Reshell handles, where it goes and the choices you have. It applies to users in every country where Reshell is available. The short answer: <b>your photos and files go only to your own spare phones on your own network. They are never sent to us or to any cloud.</b> Reshell has no account and no ads. If you choose to allow them, it sends us anonymous statistics about which features are used (section 6).</p>
+
+<h2>1. Who is responsible</h2>
+<p>Reshell is published by <b>SIYASU</b>, India (“we”, “us”). For the optional usage statistics described in section 6, SIYASU is the data controller (in India, the “data fiduciary”). For any privacy question or request, email <a href="mailto:contact@siyasu.com"><b>contact@siyasu.com</b></a>.</p>
+
+<h2>2. Summary</h2>
+<table>
+<tr><th>Information</th><th>What happens to it</th></tr>
+<tr><td>Photos, videos and files you back up</td><td>Sent directly from your device to <b>your own spare phone(s)</b> over your local network, and stored there in Reshell's private storage. <b>Never sent to us</b> or to any cloud service.</td></tr>
+<tr><td>On your everyday phone: your photos and videos, files in folders you add, and files you pick with <b>Send files</b></td><td>Read by the app only to copy them to your spare phone(s), including the location data stored inside each photo, so your backups are complete. Nothing is changed or deleted on your everyday phone. The app keeps, in its private storage, a list of which items each spare phone already has, plus each spare phone's name, local address and sign-in. Never sent to us.</td></tr>
+<tr><td>Battery level, temperature, charging state, phone model</td><td>Read on your spare phone to keep it safe and to show its status. Shown only in the app and to your devices that are signed in to it. Never sent to us.</td></tr>
+<tr><td>Signed-in devices (for example “iPhone · Safari”, or a name you choose), when each connected, which device sent each file, and who each device chose to share with</td><td>Stored on your spare phone so you can see and remove them in <b>Settings → Phones and computers connected</b>. Never sent to us.</td></tr>
+<tr><td>Access code, pairing link and sign-in tokens</td><td>Stored on your spare phone. Sign-in tokens are stored only as one-way hashes.</td></tr>
+<tr><td>Sign-in cookie in your other devices' browsers</td><td>A browser that connects keeps one cookie (“rs”) for up to one year, used only to stay signed in to your own spare phone. It is not used for tracking.</td></tr>
+<tr><td>The date you accepted the Terms, and which version</td><td>Stored on the phone only, so the app knows whether to ask you again when the terms change. Never sent to us.</td></tr>
+<tr><td>Anonymous usage statistics</td><td><b>Only if you allow it</b> (Google Analytics for Firebase, see section 6). Off unless you turn it on, on the first screen or in Settings. You can turn it off any time.</td></tr>
+<tr><td>Advertising ID, ads, cross-app tracking</td><td><b>None.</b> Reshell shows no ads and does not use the advertising ID.</td></tr>
+<tr><td>Accounts, name, email, phone number, contacts, precise location</td><td><b>Never.</b> Reshell has no accounts and no sign-up, and never asks for your contacts or device location. (Optional usage statistics include an approximate city or country, see section 6.)</td></tr>
+<tr><td>Selling or sharing personal information</td><td><b>Never.</b></td></tr>
+</table>
+
+<h2>3. How Reshell works</h2>
+<p><b>Spare phone.</b> When you turn Reshell on, it runs a small web server on the spare phone. It answers only devices on your <b>local network</b> (the same Wi-Fi, or the spare phone's own hotspot). Connections from the internet or over mobile data are refused, and Reshell does not open your phone to the internet or use any relay or tunnel. A device can sign in only with the 6-digit code shown on the spare phone, or by opening its pairing link (shown as a square QR code, so a phone's camera can open it). Wrong codes are rate-limited, and if many wrong codes are tried the code is replaced automatically, which makes guessing impractical. You can sign every device out at any time with <b>Settings → Sign everyone out</b>.</p>
+<p><b>Finding each other.</b> So that the Reshell app on your everyday phone can find it, your spare phone announces itself on your local network under its device name (for example “Moto edge 50”), the way printers and TVs do (mDNS). Only devices on the same network can see this. The everyday phone's app lists the spare phones it finds; you tap one and type its 6-digit code, or type its address yourself.</p>
+<p><b>Everyday phone.</b> The app backs up new photos and videos, and the folders you add, when the phone is on Wi-Fi with a spare phone. With more than one spare phone you choose how storage is used: <b>Mirror</b> (a copy on every spare phone), <b>Spread</b> (one copy, on the phone with the most free space) or <b>2 copies</b>. <b>My backups</b> opens your spare phone's own web page inside the app. You can turn automatic backup off, remove a spare phone, or disconnect, in the app's Settings.</p>
+<p>Apart from the optional usage statistics in section 6, Reshell does not connect to servers run by us or anyone else.</p>
+
+<h2>4. Security on your local network</h2>
+<p>Connections between your devices and your spare phone stay inside your local network and use plain HTTP, which is not encrypted, because a phone on a home network cannot get the HTTPS certificate a website uses. For that reason the app allows unencrypted (“cleartext”) connections, and uses them only to talk to local addresses: the everyday phone's app refuses any address that is not on your local network. Access is protected by the pairing code and per-device sign-in tokens. On a home network you trust this is normally fine. On a shared or public network (for example a café, hotel or office), other people on the same network could in principle see or interfere with that traffic. <b>Use Reshell only on networks you trust</b>, and do not share your code. Files are stored in Reshell's private storage on the spare phone, which other apps cannot read. Anyone who can use the unlocked phone can open Reshell, so keep a screen lock on your phones. No method of storage or transmission is 100% secure.</p>
+
+<h2>5. Permissions</h2>
+<table>
+<tr><th>Permission</th><th>Why</th></tr>
+<tr><td>Internet, network state, Wi-Fi state</td><td>To run the server on your local network and show its address, to find and reach your spare phones, and (only if you allow it) to send usage statistics.</td></tr>
+<tr><td>Foreground service (special use, spare phone)</td><td>To keep the spare phone's server running, with a visible notification you can turn it off from, while the screen is off.</td></tr>
+<tr><td>Foreground service (data sync, everyday phone)</td><td>To finish a long backup with a progress notification while you use other apps.</td></tr>
+<tr><td>Wake lock</td><td>To keep the processor and Wi-Fi awake while a device is connected, so a transfer is not cut off. Released when idle.</td></tr>
+<tr><td>Notifications</td><td>To show that Reshell is on, backup progress, and warnings if the spare phone is too warm or always at 100%.</td></tr>
+<tr><td>Run at start-up</td><td>To turn Reshell back on after the phone restarts, if you left it on. You can switch this off in Settings.</td></tr>
+<tr><td>Ignore battery optimisation (you are asked first)</td><td>So Android does not put Reshell to sleep while it waits for your devices.</td></tr>
+<tr><td>Photos and videos (everyday phone only; you are asked first, and can allow only some)</td><td>To back them up to your spare phone(s) automatically.</td></tr>
+<tr><td>Photo location (everyday phone only)</td><td>So the copies keep the location already stored in each photo, as the originals do. Reshell does not read, use or send your location.</td></tr>
+<tr><td>Folders you add, and files you send (everyday phone only)</td><td>Chosen with Android's own folder and file pickers. Reshell can read only what you chose, and you can remove folders in Settings.</td></tr>
+</table>
+<p>Reshell does not ask for your camera, microphone, contacts or device location on either phone, and does not ask for photo access on your spare phone. On computers and other devices without the app, you choose which files to send using the browser's own file picker. The web pages your spare phone shows to browsers contain no analytics or tracking.</p>
+
+<h2>6. Optional anonymous usage statistics</h2>
+<p>On the first screen, where you accept the Terms of Use and this policy, there is a separate switch, <b>Share anonymous usage stats</b>. It starts off, and accepting the terms does not depend on it. Nothing is collected unless you turn it on there, or later turn on <b>Settings → Anonymous usage stats</b>. If you do, the app uses <b>Google Analytics for Firebase</b>, a service of Google LLC / Google Ireland Limited, to collect:</p>
+<ul>
+<li><b>How the app is used</b>: for example which role a phone was set up for, that a spare phone was added or a device signed in (with how many there are), that a backup finished (with a rough count such as “10–99 files”, how many spare phones and which storage mode), that a folder was added or files were sent, which storage mode was chosen, that the share button was used (not who you shared with), and which screens were opened.</li>
+<li><b>App and device information</b>: app version, device model, Android version, language, approximate location at city or country level (worked out by Google from your connection's IP address, which Google Analytics does not store) and an app-instance identifier created for analytics.</li>
+</ul>
+<p>It <b>never</b> includes your photos, videos or files or anything about their contents, file or folder names, device names, Wi-Fi names, the local addresses of your devices, pairing codes, or anything you type. It does not use the advertising ID (the app does not have that permission), and it is not used for ads or personalised advertising.</p>
+<p>We use it only to understand which features are used and to improve the app. The legal basis is your consent, which you can withdraw at any time. Google processes it on our behalf as described in <a href="https://firebase.google.com/support/privacy">Firebase's privacy information</a>. It is kept for up to 14 months and then deleted automatically.</p>
+<p><b>Change your mind any time</b>: Settings → <b>Anonymous usage stats</b>. Turning it off stops collection and resets the analytics identifier on your phone.</p>
+
+<h2>7. International transfers</h2>
+<p>Your photos and files never leave your own devices and network. If you allow usage statistics, they are processed by Google on servers that may be outside your country, including in the United States. Google uses safeguards recognised by data protection law for such transfers, such as the European Commission's Standard Contractual Clauses. Where Indian law restricts transfers to particular countries, we follow those rules.</p>
+
+<h2>8. Sharing Hermi's résumé</h2>
+<p>If you tap <b>Share Hermi's résumé</b>, the app creates a picture with your phone's model, Android version, the date you started using Reshell and how many items it holds, then opens Android's share menu. You choose where it goes, and from then on that app's own privacy policy applies. Reshell itself sends nothing.</p>
+
+<h2 id="delete">9. How long information is kept, and how to delete it</h2>
+<p>Everything Reshell stores stays on your own phones until you delete it:</p>
+<ul>
+<li><b>A single backup</b>: delete it in <b>My backups</b> (the device that sent it can delete it).</li>
+<li><b>Everything on a spare phone</b>: <b>Settings → Delete all backups</b> on the spare phone.</li>
+<li><b>A signed-in device</b>: remove it in <b>Settings → Phones and computers connected</b>, or use <b>Sign everyone out</b>.</li>
+<li><b>A spare phone, on your everyday phone</b>: Settings → Spare phones → Remove. Its backups stay on that spare phone until you delete them there.</li>
+<li><b>Everything the app stored</b>: uninstall Reshell, or clear its storage in Android Settings → Apps → Reshell → Storage. <b>On a spare phone this permanently deletes all backups</b> it holds.</li>
+<li><b>Usage statistics</b> (only if you allowed them): turn off Settings → Anonymous usage stats, which also resets the analytics identifier. Data already sent is deleted automatically after 14 months. It is not linked to your name, but you can email <a href="mailto:contact@siyasu.com">contact@siyasu.com</a> with any request and we will help.</li>
+</ul>
+<p>Reshell excludes its data from Android cloud backup and device-to-device transfer, so your backups are never copied to Google or to a new phone. We hold no copy of your photos or files. If you email us, we use your email only to reply and keep it no longer than needed for that.</p>
+
+<h2>10. Third parties</h2>
+<p>Reshell is distributed through Google Play. Google may collect information when you download or update the app, under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. If you allow usage statistics, Google processes them as our service provider (section 6). Reshell includes open-source code, listed in <a href="licenses.html">Licences</a>. We use no other processors or service providers.</p>
+
+<h2>11. Your rights</h2>
+<p>Depending on where you live, privacy laws give you rights over personal data about you, including:</p>
+<ul>
+<li><b>EU and UK (GDPR / UK GDPR)</b>: to access, correct, delete or port your data, to restrict or object to its use, and to withdraw consent at any time without affecting earlier use.</li>
+<li><b>India (Digital Personal Data Protection Act 2023)</b>: to access a summary of your data, to correct and erase it, to withdraw consent, to nominate someone to act for you, and to have your grievance addressed. Contact us first; you may then complain to the Data Protection Board of India.</li>
+<li><b>California and other US states (CCPA/CPRA and similar laws)</b>: to know what we collect, to delete and correct it, and not to be discriminated against for using these rights. We do not sell or share personal information, or use it for targeted advertising, and we do not use sensitive personal information.</li>
+<li><b>Brazil (LGPD) and similar laws</b>: to confirm whether we process your data, to access, correct, anonymise or delete it, and to withdraw consent.</li>
+</ul>
+<p>Your photos and files never reach us, and the optional usage statistics are not linked to your name, so in most cases the quickest way to use these rights is in the app itself (section 9). For any other request or complaint, email <a href="mailto:contact@siyasu.com"><b>contact@siyasu.com</b></a>. We reply within 30 days. You may also complain to your local data protection authority (for example the Data Protection Board of India, an EU supervisory authority, the UK ICO or Brazil's ANPD).</p>
+<p><b>Your content and other people.</b> Photos and files you back up may include other people. You decide what to store and who may connect. If other members of your household use your spare phone, let them know how it works.</p>
+
+<h2>12. Children</h2>
+<p>Reshell is not directed at children under 13, and we do not knowingly collect personal information from children. A parent or guardian should set it up for a family.</p>
+
+<h2>13. Changes</h2>
+<p>If this policy changes, the new version will be published here with a new “last updated” date. If a change means Reshell collects more than described here, we will explain it in the app and ask you first.</p>
+
+<h2>14. Contact</h2>
+<p>SIYASU · <a href="mailto:contact@siyasu.com">contact@siyasu.com</a> · India</p>
+
+<footer class="muted"><a href="index.html">Reshell</a> · <a href="terms.html">Terms of Use</a> · <a href="safety.html">Battery and safety</a> · <a href="licenses.html">Open-source licences</a></footer>
+</body></html>
